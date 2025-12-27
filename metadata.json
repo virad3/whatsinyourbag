@@ -1,0 +1,5 @@
+{
+  "name": "What is in your bag?",
+  "description": "A casual arcade game where you collect falling logos with a bag. Features multiple levels, power-ups, and a global leaderboard.",
+  "requestFramePermissions": []
+}
